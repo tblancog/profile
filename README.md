@@ -12,7 +12,7 @@ Next.js site for Tony Blanco, a senior full-stack engineer. Visual layout stays 
 | `content/education.ts` | Degrees, certifications, and spoken languages |
 | `content/projects/*.json` | One file per project for the carousel |
 
-usTwo (May 2026 – Present) is the only current role, and it is the first experience card. Bixlabs (Apr 2025 – Dec 2025) and TechGenies (Aug 2024 – Dec 2025) overlapped because they were concurrent contracts. LinkedIn wins on titles, company names, and dates.
+usTwo (May 2026 – Present) is the only current role, and it is the first experience card. Bixlabs (Apr 2025 – Dec 2025) and TechGenies (Aug 2024 – Dec 2025) overlapped because they were concurrent contracts. The latest resume templates win on titles, company names, dates, and wording.
 
 `pnpm dev` picks up content edits. A production build bakes published projects in at build time.
 
