@@ -5,66 +5,60 @@ export interface SkillGroup {
 
 export const skillGroups: SkillGroup[] = [
   {
+    title: "Top skills",
+    items: ["Prisma ORM", "Zustand", "TanStack Query"],
+  },
+  {
     title: "Languages",
-    items: ["TypeScript", "JavaScript", "PHP", "Python", "SQL", "HTML", "CSS"],
+    items: ["TypeScript", "JavaScript", "PHP", "SQL", "HTML", "CSS"],
   },
   {
-    title: "Frontend",
-    items: ["React", "Next.js", "Vue", "Angular", "Tailwind CSS", "TanStack"],
-  },
-  {
-    title: "Backend",
+    title: "Frameworks",
     items: [
+      "React",
+      "Next.js",
       "Node.js",
       "Fastify",
       "NestJS",
       "Express",
+      "Vue",
+      "Angular",
       "Laravel",
-      "REST",
-      "GraphQL",
+      "React Native",
+      "Expo",
     ],
   },
   {
-    title: "Mobile",
-    items: ["React Native", "Expo"],
-  },
-  {
-    title: "Data",
+    title: "Databases",
     items: [
       "PostgreSQL",
       "MySQL",
       "MS SQL Server",
       "Prisma",
       "Sequelize",
-      "Redis",
     ],
   },
   {
     title: "Cloud & DevOps",
     items: [
-      "AWS (S3, SES, Lambda, Bedrock)",
+      "AWS (Bedrock, Lambda, S3)",
       "Azure DevOps",
       "GCP",
       "Docker",
       "Kubernetes",
       "GitHub Actions",
-      "Datadog",
-      "Vercel",
     ],
   },
   {
-    title: "Testing",
-    items: ["Playwright", "Jest", "React Testing Library"],
-  },
-  {
-    title: "AI & agentic",
+    title: "AI & Agentic Tools",
     items: [
-      "Cursor",
+      "Claude",
       "Claude Code",
+      "Cursor",
       "ChatGPT",
-      "Gemini",
+      "OpenAI",
       "AWS Bedrock",
-      "LLM integration",
+      "RAG Systems",
     ],
   },
 ];
